@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="./Minimalistic AJAY Logo Design.png" alt="">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Process</a></li>
+                <li><a href="">Portfolio</a></li>
+                <li><a href="">Blog</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="" class="contact-btn">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="top-clock">
+            <div class="clock" id="clock">00:00:00</div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Hi There,</h2>
+            <h1>I'm <span class="highlight">ajay giri <span class="orange">goswami</span></span></h1>
+            <p>I Am Into <span class="red">Web Development</span></p>
+            <a href="#about" class="btn">About Me <i class="fa-solid fa-arrow-down"></i></a>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-dev"></i></a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="./WhatsApp Image 2025-09-20 at 13.12.04_6147a8cd.jpg" alt="Profile Photo">
+        </div>
+    </section>
+
+    <!-- ABOUT / PHOTO-CARD SECTION -->
+    <div class="container">
+        <div class="photo-card">
+            <div class="photo-wrap">
+                <img src="./WhatsApp Image 2025-09-20 at 13.12.04_6147a8cd.jpg" alt="Profile Photo">
+            </div>
+            <div class="social-badge">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-dev"></i></a>
+            </div>
+        </div>
+
+        <div class="content-top">
+            <h1>I am Professional User <br> Experience Designer</h1>
+            <p>I design and develop services for customers specializing in creating stylish, modern websites, web services, and online stores. My passion is to design digital user experiences.</p>
+            <p>I design and develop services for customers specializing in creating stylish, modern websites, web services.</p>
+            <div class="actions">
+                <a href="#" class="btn primary">My Projects</a>
+                <a href="#" class="btn outline">Download CV</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- WORK PROCESS SECTION -->
+    <div class="top-container">
+        <div class="left">
+            <h1>Work Process</h1>
+            <p>Driven by design and powered by code, I create digital interfaces that feel intuitive and perform seamlessly. Every layout, animation, and component is crafted with intention — merging usability with visual clarity.</p>
+            <p>I blend clean design with efficient code to build engaging, user-friendly web experiences that stand out.</p>
+        </div>
+        <div class="right">
+            <div class="card">
+                <div class="icon">📅</div>
+                <h3>1. Research</h3>
+                <p>Design meets function in every pixel, blending clarity with intuitive motion.</p>
+            </div>
+            <div class="card">
+                <div class="icon">📈</div>
+                <h3>2. Analyze</h3>
+                <p>Crafting clean, thoughtful interfaces where form flows seamlessly into function and clarity.</p>
+            </div>
+            <div class="card">
+                <div class="icon" style="background-color:#8b5cf6; color:white;">✏</div>
+                <h3>3. Design</h3>
+                <p>I design seamless digital experiences with precision, purpose, and a touch of elegance.</p>
+            </div>
+            <div class="card">
+                <div class="icon">💻</div>
+                <h3>4. Launch</h3>
+                <p>I craft digital products where thoughtful design meets performance-driven, responsive development.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FORM SECTION -->
+     <form action="https://sheetdb.io/api/v1/b99s6k7twe69q" method="post">
+
+       <div class="form-container">
+         <h2>Form Curriculum</h2>
+         <form id="myForm" onsubmit="return validateForm()">
+           <label>Name</label>
+           <input type="text" id="name" placeholder="Your Name" name="data[Name]">
+           <div id="nameError" class="error"></div>
+           
+           <label>Phone Number</label>
+           <input type="text" id="phone" placeholder="Enter 10-digit number"number ="data[number]">
+           <div id="phoneError" class="error"></div>
+           
+           <label>Occupation</label>
+           <select id="occupation">
+             <option value="">Select Occupation</option>
+             <option value="Student">BCA</option>
+             <option value="Professional">MCA</option>
+             <option value="Other">B CECH</option>
+             <option value="Other">Other</option>
+            </select>
+            <div id="occupationError" class="error"></div>
+            
+            <label>Highest Education</label>
+            <select id="education">
+              <option value="">Select Education</option>
+              <option value="10th">FULL STACK DEVELOPMENT </option>
+              <option value="12th">DATA SCIENCE AI & MI</option>
+                <option value="Graduate">COMPUTER SCIENCE</option>
+                <option value="Post Graduate">MASTER OF COMPUTER SCIENCE</option>
+            </select>
+            <div id="educationError" class="error"></div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="policy">
+                <label for="policy">I agree to Privacy Policy & Terms</label>
+                <div id="policyError" class="error"></div>
+              </div>
+              <button type="submit" class="btn">Continue</button>
+            </form>
+          </div>
+        </form>
+ <div class="container_part">
+        <div class="accordion-header">
+            <h1> Frequently Asked Questions</h1>
+            <div class="accordion-items">
+                <div class="header_part">
+                    <button class="button">1. How does React work?<i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-minus"></i></button>
+                </div>
+                <div class="content">
+
+                    <p>Understanding the inner workings of React is crucial for any MERN stack developer. This question
+                        often delves into the virtual DOM and the reconciliation process. A solid grasp of React’s
+                        component-based architecture is equally important to showcase your proficiency.
+                    </p>
+
+                </div>
+
+            </div>
+            <div class="accordion-items">
+                <div class="header_part">
+                    <button class="button">2. What are props in React?<i class="fa-solid fa-plus"></i><i
+                            class="fa-solid fa-minus"></i></button>
+                </div>
+                <div class="content">
+                    <p>React’s props play a pivotal role in passing data between components. An in-depth understanding
+                        of props and their manipulation is crucial for effective communication between different parts
+                        of your React application.
+                    </p>
+
+                </div>
+            </div>
+            <div class="accordion-items">
+                <div class="header_part">
+                    <button class="button">3. What Is Replication In MongoDB?<i class="fa-solid fa-plus"></i><i
+                            class="fa-solid fa-minus"></i></button>
+                </div>
+                <div class="content">
+                    <p>MongoDB’s replication ensures data redundancy and fault tolerance, vital aspects of database
+                        management. Explaining how MongoDB handles replication showcases your knowledge of ensuring data
+                        integrity in distributed environments.
+                    </p>
+
+                </div>
+            </div>
+            <div class="accordion-items">
+                <div class="header_part">
+                    <button class="button">4. What do you mean by Asynchronous API?<i class="fa-solid fa-plus"></i><i
+                            class="fa-solid fa-minus"></i>
+                    </button>
+                </div>
+                <div class="content">
+                    <p>In the context of MERN stack development, dealing with asynchronous operations is inevitable.
+                        Clarifying the concept of asynchronous APIs and how they contribute to non-blocking operations
+                        is essential.
+                    </p>
+
+                </div>
+            </div>
+            <div class="accordion-items">
+                <div class="header_part">
+                    <button class="button">5. How does Node.js handle child threads?<i class="fa-solid fa-plus"></i><i
+                            class="fa-solid fa-minus"></i>
+                    </button>
+                </div>
+                <div class="content">
+                    <p>Node.js is known for its single-threaded event loop. Clarifying how Node.js handles child threads
+                        in the context of this event-driven architecture illustrates your understanding of concurrency
+                        in Node.js.
+                    </p>
+
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+    <script src="./js/script.js"></script>
+</body>
+</html>
